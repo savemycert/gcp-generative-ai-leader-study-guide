@@ -441,24 +441,24 @@ For many more, with the same explanation on every option, use the [GenAI Leader 
 
 *Google Cloud's gen AI offerings*
 
-**A developer wants to browse one curated catalog that lists Gemini, Gemma, Imagen and Veo alongside open and partner options such as Llama and Claude, read a card describing each one, and compare them before choosing one for a new project. Which Google Cloud offering provides this?** Choose one.
+**A developer wants to browse one curated catalog that lists Gemini, Gemma and Veo alongside open and partner options such as Llama and Claude, read a card describing each one, and compare them before choosing one for a new project. Which Google Cloud offering provides this?** Choose one.
 
-- **a.** Document AI API
+- **a.** Agent Search
 - **b.** Model Garden
-- **c.** Agent Search
-- **d.** Agent Platform AutoML
+- **c.** Agent Platform AutoML
+- **d.** Document AI API
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Answer: b**
 
-- **a** ❌ Document AI is a pre-trained API that extracts structured data from documents. It is a single-task service, not a catalog of foundation models.
+- **a** ❌ Agent Search delivers out-of-the-box search and grounded answers over an organization's own content. It does not list or compare foundation models.
 - **b** ✅ Correct. Model Garden is Agent Platform's curated library of Google, open and partner models, each with a model card, so developers can compare them and start using the one they choose.
-- **c** ❌ Agent Search delivers out-of-the-box search and grounded answers over an organization's own content. It does not list or compare foundation models.
-- **d** ❌ AutoML trains a new custom model from your own labeled data. It does not offer a catalog of existing Google, open and partner models to compare.
+- **c** ❌ AutoML trains a new custom model from your own labeled data. It does not offer a catalog of existing Google, open and partner models to compare.
+- **d** ❌ Document AI is a pre-trained API that extracts structured data from documents. It is a single-task service, not a catalog of foundation models.
 
-**The concept.** Model Garden is the model discovery hub inside Agent Platform: one curated library of Google's models (Gemini, Gemma, Imagen, Veo), open models and partner models, each documented with a model card describing capabilities, intended uses and limits.
+**The concept.** Model Garden is the model discovery hub inside Agent Platform: one curated library of Google's models (such as Gemini, Gemma and Veo), open models and partner models, each documented with a model card describing capabilities, intended uses and limits.
 
 **Why this is correct.** The developer's need is to discover and compare many existing models before committing, which is exactly Model Garden's job. Agent Search and AutoML are also Agent Platform capabilities, but one searches company content and the other trains a new model from labeled data. Document AI is a task-specific pre-trained API.
 
